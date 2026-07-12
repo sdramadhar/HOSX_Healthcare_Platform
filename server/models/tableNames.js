@@ -1,0 +1,21 @@
+export const tableNames = [
+  "users",
+  "patients",
+  "doctors",
+  "appointments",
+  "health_records",
+  "iot_data",
+  "skin_scans",
+  "mental_health_logs",
+  "risk_predictions",
+  "disease_reports",
+  "ocr_reports",
+  "medications",
+  "hospital_beds",
+  "notifications",
+  "emergency_alerts",
+  "fitness_logs",
+  "voice_logs",
+  "family_members",
+  "audit_logs"
+];

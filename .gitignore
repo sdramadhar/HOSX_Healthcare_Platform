@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+*.log
+data/*.tmp
+coverage/
+.vscode/
+.DS_Store
+server-run.*.log

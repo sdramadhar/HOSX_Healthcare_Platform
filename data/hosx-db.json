@@ -1,0 +1,2181 @@
+{
+  "users": [
+    {
+      "id": "usr_61fb6b5e1f6a",
+      "name": "Patient Review",
+      "email": "patient@hosx.health",
+      "passwordHash": "910c49458f62928a456130f8eacb8e3b72370a8620171663286521116e6fa1d0",
+      "role": "Patient",
+      "emailVerified": true,
+      "createdAt": "2026-07-12T05:22:15.461Z",
+      "updated_at": "2026-07-12T07:07:23.408Z"
+    },
+    {
+      "id": "usr_cc204592a8bb",
+      "name": "doctor",
+      "email": "doctor@hosx.health",
+      "passwordHash": "910c49458f62928a456130f8eacb8e3b72370a8620171663286521116e6fa1d0",
+      "role": "Doctor",
+      "emailVerified": true,
+      "createdAt": "2026-07-12T05:22:15.461Z"
+    },
+    {
+      "id": "usr_9e8f37033061",
+      "name": "admin",
+      "email": "admin@hosx.health",
+      "passwordHash": "910c49458f62928a456130f8eacb8e3b72370a8620171663286521116e6fa1d0",
+      "role": "Hospital Admin",
+      "emailVerified": true,
+      "createdAt": "2026-07-12T05:22:15.461Z"
+    },
+    {
+      "id": "usr_3ed5d9a325d1",
+      "name": "super",
+      "email": "super@hosx.health",
+      "passwordHash": "910c49458f62928a456130f8eacb8e3b72370a8620171663286521116e6fa1d0",
+      "role": "Super Admin",
+      "emailVerified": true,
+      "createdAt": "2026-07-12T05:22:15.461Z"
+    },
+    {
+      "id": "usr_2d9537c05830",
+      "name": "Audit User",
+      "email": "final.audit+0e53d9@hosx.health",
+      "passwordHash": "910c49458f62928a456130f8eacb8e3b72370a8620171663286521116e6fa1d0",
+      "role": "Patient",
+      "emailVerified": false,
+      "createdAt": "2026-07-12T07:05:47.282Z"
+    },
+    {
+      "id": "usr_5b330a426c0e",
+      "name": "Audit User",
+      "email": "final.audit+4e4a56@hosx.health",
+      "passwordHash": "910c49458f62928a456130f8eacb8e3b72370a8620171663286521116e6fa1d0",
+      "role": "Patient",
+      "emailVerified": false,
+      "createdAt": "2026-07-12T07:07:23.235Z"
+    },
+    {
+      "id": "usr_05ce3793bd59",
+      "name": "Audit User",
+      "email": "x410c6f@hosx.health",
+      "passwordHash": "910c49458f62928a456130f8eacb8e3b72370a8620171663286521116e6fa1d0",
+      "role": "Patient",
+      "emailVerified": false,
+      "createdAt": "2026-07-12T07:08:43.285Z"
+    }
+  ],
+  "user_sessions": [
+    {
+      "id": "ses_30ae525836c2",
+      "user_id": "usr_61fb6b5e1f6a",
+      "refresh_token": "eyJzdWIiOiJ1c3JfNjFmYjZiNWUxZjZhIiwicm9sZSI6IlBhdGllbnQiLCJ0eXBlIjoicmVmcmVzaCIsImlhdCI6MTc4MzgzOTk0NzIxNX0.kL8VXgelZ3yQE44ue36SZ7eb",
+      "created_at": "2026-07-12T07:05:47.215Z",
+      "expires_at": "2026-08-11T07:05:47.215Z"
+    },
+    {
+      "provider": "google",
+      "created_at": "2026-07-12T07:05:47.390Z"
+    },
+    {
+      "id": "ses_aece505246f2",
+      "user_id": "usr_61fb6b5e1f6a",
+      "refresh_token": "eyJzdWIiOiJ1c3JfNjFmYjZiNWUxZjZhIiwicm9sZSI6IlBhdGllbnQiLCJ0eXBlIjoicmVmcmVzaCIsImlhdCI6MTc4Mzg0MDA0MzE5M30.QsOj7C0eu064w2NYxlTmxzXu",
+      "created_at": "2026-07-12T07:07:23.193Z",
+      "expires_at": "2026-08-11T07:07:23.193Z"
+    },
+    {
+      "provider": "google",
+      "email": "patient@hosx.health",
+      "created_at": "2026-07-12T07:07:23.354Z"
+    },
+    {
+      "id": "ses_a1ed0e56fd13",
+      "user_id": "usr_61fb6b5e1f6a",
+      "refresh_token": "eyJzdWIiOiJ1c3JfNjFmYjZiNWUxZjZhIiwicm9sZSI6IlBhdGllbnQiLCJ0eXBlIjoicmVmcmVzaCIsImlhdCI6MTc4Mzg0MDA4NjA4Nn0.ipXfJV2fKKJEmfDUddppoV0p",
+      "created_at": "2026-07-12T07:08:06.087Z",
+      "expires_at": "2026-08-11T07:08:06.087Z"
+    },
+    {
+      "provider": "google",
+      "email": "patient@hosx.health",
+      "created_at": "2026-07-12T07:08:43.446Z"
+    },
+    {
+      "user_id": "pat_demo",
+      "logged_out_at": "2026-07-12T07:08:44.069Z"
+    },
+    {
+      "id": "ses_f5663de9b282",
+      "user_id": "usr_61fb6b5e1f6a",
+      "refresh_token": "eyJzdWIiOiJ1c3JfNjFmYjZiNWUxZjZhIiwicm9sZSI6IlBhdGllbnQiLCJ0eXBlIjoicmVmcmVzaCIsImlhdCI6MTc4Mzg0MDE5NzAyN30.7n_O0lQUC6EWl-rhMLvx--oX",
+      "created_at": "2026-07-12T07:09:57.027Z",
+      "expires_at": "2026-08-11T07:09:57.027Z"
+    }
+  ],
+  "otp_verifications": [
+    {
+      "otp": "240826",
+      "status": "verified",
+      "created_at": "2026-07-12T07:05:47.334Z"
+    },
+    {
+      "otp": "240826",
+      "status": "verified",
+      "created_at": "2026-07-12T07:07:23.296Z"
+    },
+    {
+      "otp": "240826",
+      "status": "verified",
+      "created_at": "2026-07-12T07:08:43.387Z"
+    }
+  ],
+  "password_resets": [
+    {
+      "email": "patient@hosx.health",
+      "token": "reset_fddae5811e07",
+      "created_at": "2026-07-12T07:05:47.307Z"
+    },
+    {
+      "email": "patient@hosx.health",
+      "status": "reset",
+      "created_at": "2026-07-12T07:05:47.363Z"
+    },
+    {
+      "email": "patient@hosx.health",
+      "token": "reset_e006d6bcf8d9",
+      "created_at": "2026-07-12T07:07:23.266Z"
+    },
+    {
+      "email": "patient@hosx.health",
+      "status": "reset",
+      "created_at": "2026-07-12T07:07:23.327Z"
+    },
+    {
+      "email": "patient@hosx.health",
+      "token": "reset_3fa5f4b85a28",
+      "created_at": "2026-07-12T07:08:43.360Z"
+    },
+    {
+      "email": "patient@hosx.health",
+      "status": "reset",
+      "created_at": "2026-07-12T07:08:43.419Z"
+    }
+  ],
+  "audit_logs": [
+    {
+      "id": "aud_de35c6b9c279",
+      "actor": "system",
+      "action": "fitness_logs.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:03:25.551Z"
+    },
+    {
+      "id": "aud_65d3ac9e0bb0",
+      "actor": "system",
+      "action": "voice_logs.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:03:26.051Z"
+    },
+    {
+      "id": "aud_8d5e06497b45",
+      "actor": "usr_61fb6b5e1f6a",
+      "action": "auth.login",
+      "metadata": {
+        "role": "Patient"
+      },
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:05:47.215Z"
+    },
+    {
+      "id": "aud_aac411410933",
+      "actor": "usr_2d9537c05830",
+      "action": "auth.signup",
+      "metadata": {
+        "role": "Patient"
+      },
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:05:47.282Z"
+    },
+    {
+      "id": "aud_76e0f546555e",
+      "actor": "system",
+      "action": "password_resets.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:05:47.307Z"
+    },
+    {
+      "id": "aud_91be21ddf39d",
+      "actor": "system",
+      "action": "otp_verifications.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:05:47.334Z"
+    },
+    {
+      "id": "aud_9b4cef8463f7",
+      "actor": "system",
+      "action": "password_resets.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:05:47.363Z"
+    },
+    {
+      "id": "aud_13f0c5b6d0ff",
+      "actor": "system",
+      "action": "user_sessions.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:05:47.390Z"
+    },
+    {
+      "id": "aud_d0a62bcca8c3",
+      "actor": "usr_61fb6b5e1f6a",
+      "action": "profile.update",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:05:47.454Z"
+    },
+    {
+      "id": "aud_c4a8e6dfb098",
+      "actor": "usr_61fb6b5e1f6a",
+      "action": "settings.security.update",
+      "metadata": {
+        "twoFactor": false,
+        "sessionTimeout": "30",
+        "updated_at": "2026-07-12T07:05:47.484Z"
+      },
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:05:47.484Z"
+    },
+    {
+      "id": "aud_4c37102b12ae",
+      "actor": "usr_61fb6b5e1f6a",
+      "action": "settings.password.change",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:05:47.511Z"
+    },
+    {
+      "id": "aud_be191ee077aa",
+      "actor": "system",
+      "action": "patients.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:05:47.578Z"
+    },
+    {
+      "id": "aud_89fd7015042e",
+      "actor": "usr_61fb6b5e1f6a",
+      "action": "auth.login",
+      "metadata": {
+        "role": "Patient"
+      },
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:07:23.193Z"
+    },
+    {
+      "id": "aud_ce28b3ac7f5e",
+      "actor": "usr_5b330a426c0e",
+      "action": "auth.signup",
+      "metadata": {
+        "role": "Patient"
+      },
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:07:23.235Z"
+    },
+    {
+      "id": "aud_08f2563b546e",
+      "actor": "system",
+      "action": "password_resets.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:07:23.266Z"
+    },
+    {
+      "id": "aud_b53bc278f21c",
+      "actor": "system",
+      "action": "otp_verifications.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:07:23.296Z"
+    },
+    {
+      "id": "aud_12225214c2c5",
+      "actor": "system",
+      "action": "password_resets.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:07:23.327Z"
+    },
+    {
+      "id": "aud_0dd9a905e25b",
+      "actor": "system",
+      "action": "user_sessions.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:07:23.354Z"
+    },
+    {
+      "id": "aud_9886fba36116",
+      "actor": "usr_61fb6b5e1f6a",
+      "action": "profile.update",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:07:23.409Z"
+    },
+    {
+      "id": "aud_a6ce17db8d03",
+      "actor": "usr_61fb6b5e1f6a",
+      "action": "settings.security.update",
+      "metadata": {
+        "twoFactor": true,
+        "sessionTimeout": "30",
+        "updated_at": "2026-07-12T07:07:23.436Z"
+      },
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:07:23.436Z"
+    },
+    {
+      "id": "aud_a4fa0c0962d7",
+      "actor": "usr_61fb6b5e1f6a",
+      "action": "settings.password.change",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:07:23.467Z"
+    },
+    {
+      "id": "aud_15f2b321d3c3",
+      "actor": "system",
+      "action": "patients.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:07:23.534Z"
+    },
+    {
+      "id": "aud_3d7398028f39",
+      "actor": "system",
+      "action": "doctors.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:07:23.680Z"
+    },
+    {
+      "id": "aud_088b1a03c670",
+      "actor": "system",
+      "action": "appointments.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:07:23.736Z"
+    },
+    {
+      "id": "aud_48c9b83922a8",
+      "actor": "system",
+      "action": "medical_records.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:07:23.841Z"
+    },
+    {
+      "id": "aud_094c71f0d5bb",
+      "actor": "pat_demo",
+      "action": "vitals.create",
+      "metadata": {
+        "alerts": 0
+      },
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:07:23.914Z"
+    },
+    {
+      "id": "aud_d431fca0102f",
+      "actor": "pat_demo",
+      "action": "skin.scan",
+      "metadata": {
+        "disease": "Acne"
+      },
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:07:23.954Z"
+    },
+    {
+      "id": "aud_2538564de1df",
+      "actor": "pat_demo",
+      "action": "sos.trigger",
+      "metadata": {
+        "severity": "critical"
+      },
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:07:24.016Z"
+    },
+    {
+      "id": "aud_6ff1967facee",
+      "actor": "system",
+      "action": "fitness_logs.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:07:24.099Z"
+    },
+    {
+      "id": "aud_d5e675585d6e",
+      "actor": "system",
+      "action": "medications.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:07:24.156Z"
+    },
+    {
+      "id": "aud_5e6fe5ac2ae1",
+      "actor": "system",
+      "action": "voice_logs.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:07:24.216Z"
+    },
+    {
+      "id": "aud_d146283cbd55",
+      "actor": "system",
+      "action": "voice_logs.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:07:24.235Z"
+    },
+    {
+      "id": "aud_e0f486db733b",
+      "actor": "usr_61fb6b5e1f6a",
+      "action": "auth.login",
+      "metadata": {
+        "role": "Patient"
+      },
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:08:06.087Z"
+    },
+    {
+      "id": "aud_5716a6059f4f",
+      "actor": "system",
+      "action": "patients.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:08:06.172Z"
+    },
+    {
+      "id": "aud_25c660180200",
+      "actor": "system",
+      "action": "doctors.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:08:06.275Z"
+    },
+    {
+      "id": "aud_e57fa8d333e5",
+      "actor": "system",
+      "action": "appointments.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:08:06.301Z"
+    },
+    {
+      "id": "aud_d294de79cf03",
+      "actor": "system",
+      "action": "medical_records.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:08:06.378Z"
+    },
+    {
+      "id": "aud_42f6bc468e51",
+      "actor": "system",
+      "action": "family_members.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:08:06.429Z"
+    },
+    {
+      "id": "aud_61204d0672cf",
+      "actor": "system",
+      "action": "notifications.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:08:06.480Z"
+    },
+    {
+      "id": "aud_1bf6f3c9d86e",
+      "actor": "usr_05ce3793bd59",
+      "action": "auth.signup",
+      "metadata": {
+        "role": "Patient"
+      },
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:08:43.287Z"
+    },
+    {
+      "id": "aud_174d3c4734fa",
+      "actor": "system",
+      "action": "password_resets.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:08:43.360Z"
+    },
+    {
+      "id": "aud_8e69ed18515d",
+      "actor": "system",
+      "action": "otp_verifications.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:08:43.387Z"
+    },
+    {
+      "id": "aud_affec687d666",
+      "actor": "system",
+      "action": "password_resets.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:08:43.419Z"
+    },
+    {
+      "id": "aud_aa86ca6e9707",
+      "actor": "system",
+      "action": "user_sessions.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:08:43.446Z"
+    },
+    {
+      "id": "aud_7537927bd22b",
+      "actor": "usr_61fb6b5e1f6a",
+      "action": "settings.security.update",
+      "metadata": {
+        "twoFactor": true,
+        "sessionTimeout": "30",
+        "updated_at": "2026-07-12T07:08:43.473Z"
+      },
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:08:43.473Z"
+    },
+    {
+      "id": "aud_2c2bece52374",
+      "actor": "usr_61fb6b5e1f6a",
+      "action": "settings.password.change",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:08:43.505Z"
+    },
+    {
+      "id": "aud_0eae7a12a457",
+      "actor": "pat_demo",
+      "action": "vitals.create",
+      "metadata": {
+        "alerts": 0
+      },
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:08:43.561Z"
+    },
+    {
+      "id": "aud_7e41ede22381",
+      "actor": "pat_demo",
+      "action": "skin.scan",
+      "metadata": {
+        "disease": "Psoriasis"
+      },
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:08:43.588Z"
+    },
+    {
+      "id": "aud_1862d7488924",
+      "actor": "pat_demo",
+      "action": "sos.trigger",
+      "metadata": {
+        "severity": "critical"
+      },
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:08:43.663Z"
+    },
+    {
+      "id": "aud_6d768c48652a",
+      "actor": "system",
+      "action": "fitness_logs.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:08:43.748Z"
+    },
+    {
+      "id": "aud_afe5cbc387f8",
+      "actor": "system",
+      "action": "medications.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:08:43.821Z"
+    },
+    {
+      "id": "aud_8674327ee7d5",
+      "actor": "system",
+      "action": "voice_logs.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:08:43.847Z"
+    },
+    {
+      "id": "aud_9b4e4bd92537",
+      "actor": "system",
+      "action": "voice_logs.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:08:43.872Z"
+    },
+    {
+      "id": "aud_ad6ca2ceb5c3",
+      "actor": "system",
+      "action": "report.generate",
+      "metadata": {
+        "id": "rep_8d1bfb66b530",
+        "type": "health",
+        "format": "pdf",
+        "status": "generated",
+        "url": "/reports/health-1783840123962.pdf",
+        "created_at": "2026-07-12T07:08:43.962Z"
+      },
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:08:43.962Z"
+    },
+    {
+      "id": "aud_01f008831307",
+      "actor": "pat_demo",
+      "action": "user_sessions.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:08:44.070Z"
+    },
+    {
+      "id": "aud_2836b652c09c",
+      "actor": "usr_61fb6b5e1f6a",
+      "action": "auth.login",
+      "metadata": {
+        "role": "Patient"
+      },
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:09:57.027Z"
+    },
+    {
+      "id": "aud_e6ad0bd8736b",
+      "actor": "pat_demo",
+      "action": "vitals.create",
+      "metadata": {
+        "alerts": 0
+      },
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:09:57.135Z"
+    },
+    {
+      "id": "aud_b53eff10e9fb",
+      "actor": "pat_demo",
+      "action": "skin.scan",
+      "metadata": {
+        "disease": "Skin Cancer Indicators"
+      },
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:09:57.158Z"
+    },
+    {
+      "id": "aud_466218fcca38",
+      "actor": "pat_demo",
+      "action": "sos.trigger",
+      "metadata": {
+        "severity": "critical"
+      },
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:09:57.205Z"
+    },
+    {
+      "id": "aud_b4f993a744da",
+      "actor": "system",
+      "action": "appointments.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:09:57.256Z"
+    },
+    {
+      "id": "aud_e062d3f3e629",
+      "actor": "system",
+      "action": "fitness_logs.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:09:57.312Z"
+    },
+    {
+      "id": "aud_52d6da24e8cd",
+      "actor": "system",
+      "action": "medications.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:09:57.368Z"
+    },
+    {
+      "id": "aud_27d78f9f09a9",
+      "actor": "system",
+      "action": "voice_logs.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:09:57.392Z"
+    },
+    {
+      "id": "aud_7aed6431df92",
+      "actor": "system",
+      "action": "report.generate",
+      "metadata": {
+        "id": "rep_a9e87bd15a9a",
+        "type": "health",
+        "format": "pdf",
+        "status": "generated",
+        "url": "/reports/health-1783840197482.pdf",
+        "created_at": "2026-07-12T07:09:57.482Z"
+      },
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:09:57.482Z"
+    },
+    {
+      "id": "aud_e1084cf352c1",
+      "actor": "system",
+      "action": "patients.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:11:21.403Z"
+    },
+    {
+      "id": "aud_ab624e322127",
+      "actor": "system",
+      "action": "doctors.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:11:21.524Z"
+    },
+    {
+      "id": "aud_653bffa191ec",
+      "actor": "system",
+      "action": "appointments.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:11:21.552Z"
+    },
+    {
+      "id": "aud_af0f115279a9",
+      "actor": "system",
+      "action": "medical_records.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:11:21.655Z"
+    },
+    {
+      "id": "aud_7a82e5d7bae5",
+      "actor": "system",
+      "action": "medications.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:11:21.723Z"
+    },
+    {
+      "id": "aud_6d45746099a5",
+      "actor": "system",
+      "action": "family_members.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:11:21.792Z"
+    },
+    {
+      "id": "aud_e4100237896a",
+      "actor": "system",
+      "action": "notifications.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:11:21.855Z"
+    },
+    {
+      "id": "aud_12af74c98882",
+      "actor": "pat_demo",
+      "action": "skin.scan",
+      "metadata": {
+        "disease": "Acne"
+      },
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:18:40.719Z"
+    },
+    {
+      "id": "aud_8f3723beda98",
+      "actor": "system",
+      "action": "appointments.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:23:22.699Z"
+    },
+    {
+      "id": "aud_06bdd5b78c41",
+      "actor": "system",
+      "action": "appointments.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:23:46.595Z"
+    },
+    {
+      "id": "aud_9dd40c89de7c",
+      "actor": "system",
+      "action": "appointments.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:23:48.556Z"
+    },
+    {
+      "id": "aud_d4c5381ec61c",
+      "actor": "system",
+      "action": "appointments.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:23:54.826Z"
+    },
+    {
+      "id": "aud_18612ec83780",
+      "actor": "system",
+      "action": "fitness_logs.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:25:33.623Z"
+    },
+    {
+      "id": "aud_6578b29105d1",
+      "actor": "system",
+      "action": "voice_logs.create",
+      "metadata": {},
+      "ip": "local-demo",
+      "created_at": "2026-07-12T07:28:24.484Z"
+    }
+  ],
+  "patients": [
+    {
+      "id": "pat_demo",
+      "user_id": "usr_61fb6b5e1f6a",
+      "age": 42,
+      "gender": "Female",
+      "blood_group": "O+",
+      "height": 168,
+      "weight": 69,
+      "allergies": [
+        "Penicillin"
+      ],
+      "medical_history": [
+        "Hypertension"
+      ],
+      "updated_at": "2026-07-12T07:07:23.408Z"
+    },
+    {
+      "id": "pat_f2fffc4cde1d",
+      "user_id": "usr_2d9537c05830",
+      "age": 42,
+      "gender": "Not specified",
+      "blood_group": "O+",
+      "height": 172,
+      "weight": 74,
+      "allergies": [],
+      "medical_history": []
+    },
+    {
+      "id": "pat_5a927f4b2877",
+      "weight": 74,
+      "age": 36,
+      "height": 176,
+      "name": "Audit Patient 4332",
+      "blood_group": "A+",
+      "allergies": [
+        "Dust"
+      ],
+      "medical_history": [
+        "Asthma"
+      ],
+      "gender": "Male",
+      "created_at": "2026-07-12T07:05:47.578Z"
+    },
+    {
+      "id": "pat_64838af2a3d5",
+      "user_id": "usr_5b330a426c0e",
+      "age": 42,
+      "gender": "Not specified",
+      "blood_group": "O+",
+      "height": 172,
+      "weight": 74,
+      "allergies": [],
+      "medical_history": []
+    },
+    {
+      "id": "pat_8c2449d87e80",
+      "user_id": "usr_05ce3793bd59",
+      "age": 42,
+      "gender": "Not specified",
+      "blood_group": "O+",
+      "height": 172,
+      "weight": 74,
+      "allergies": [],
+      "medical_history": []
+    }
+  ],
+  "doctors": [
+    {
+      "id": "doc_demo",
+      "name": "Dr. Asha Menon",
+      "specialty": "Cardiology",
+      "experience": 14,
+      "rating": 4.9
+    }
+  ],
+  "appointments": [
+    {
+      "id": "apt_341194e1891a",
+      "status": "booked",
+      "meeting_link": "https://meet.hosx.health/demo-room",
+      "prescription_status": "pending",
+      "time": "2026-07-18 11:00",
+      "doctor": "Dr. Asha Menon",
+      "specialty": "Cardiology",
+      "type": "video",
+      "created_at": "2026-07-12T07:09:57.256Z"
+    },
+    {
+      "id": "apt_9f28e3fc2537",
+      "status": "booked",
+      "meeting_link": "https://meet.hosx.health/demo-room",
+      "prescription_status": "pending",
+      "doctor": "Dr. Asha Menon",
+      "specialty": "Cardiology",
+      "time": "Today 5:30 PM",
+      "type": "video",
+      "created_at": "2026-07-12T07:23:22.699Z"
+    },
+    {
+      "id": "apt_292393ab4b94",
+      "status": "booked",
+      "meeting_link": "https://meet.hosx.health/demo-room",
+      "prescription_status": "pending",
+      "doctor": "Dr. Asha Menon",
+      "specialty": "Cardiology",
+      "time": "Today 5:30 PM",
+      "type": "follow-up",
+      "created_at": "2026-07-12T07:23:46.595Z"
+    },
+    {
+      "id": "apt_a20f432c4be8",
+      "status": "booked",
+      "meeting_link": "https://meet.hosx.health/demo-room",
+      "prescription_status": "pending",
+      "doctor": "Dr. Asha Menon",
+      "specialty": "Cardiology",
+      "time": "Today 5:30 PM",
+      "type": "voice",
+      "created_at": "2026-07-12T07:23:48.556Z"
+    },
+    {
+      "id": "apt_d398a6950eef",
+      "status": "booked",
+      "meeting_link": "https://meet.hosx.health/demo-room",
+      "prescription_status": "pending",
+      "doctor": "Dr. Asha Menon",
+      "specialty": "Cardiology",
+      "time": "Today 5:30 PM",
+      "type": "follow-up",
+      "created_at": "2026-07-12T07:23:54.826Z"
+    }
+  ],
+  "health_records": [],
+  "medical_records": [],
+  "prescriptions": [],
+  "lab_reports": [],
+  "scans": [],
+  "consultation_notes": [],
+  "iot_devices": [],
+  "vitals": [
+    {
+      "id": "vit_5851eebcfd14",
+      "patient_id": "pat_demo",
+      "bloodPressure": 122,
+      "glucose": 109,
+      "spo2": 98,
+      "heartRate": 78,
+      "temperature": 98.4,
+      "stress": 28,
+      "created_at": "2026-07-12T07:07:23.914Z"
+    },
+    {
+      "id": "vit_418485ec0f46",
+      "patient_id": "pat_demo",
+      "bloodPressure": 120,
+      "glucose": 110,
+      "spo2": 97,
+      "heartRate": 80,
+      "temperature": 98.6,
+      "stress": 30,
+      "created_at": "2026-07-12T07:08:43.561Z"
+    },
+    {
+      "id": "vit_d19ce170df62",
+      "patient_id": "pat_demo",
+      "bloodPressure": 121,
+      "glucose": 111,
+      "spo2": 99,
+      "heartRate": 77,
+      "temperature": 98.5,
+      "stress": 24,
+      "created_at": "2026-07-12T07:09:57.135Z"
+    }
+  ],
+  "iot_data": [],
+  "health_alerts": [],
+  "skin_scans": [
+    {
+      "id": "skin_b6083b490661",
+      "patient_id": "pat_demo",
+      "image_url": "/uploads/skin-audit.jpg",
+      "disease_name": "Acne",
+      "confidence_score": "84%",
+      "severity": "Moderate",
+      "recommendation": "Schedule dermatologist review and monitor lesion changes for 14 days.",
+      "created_at": "2026-07-12T07:07:23.954Z"
+    },
+    {
+      "id": "skin_22dbef0a91bb",
+      "patient_id": "pat_demo",
+      "image_url": "/uploads/skin.jpg",
+      "disease_name": "Psoriasis",
+      "confidence_score": "91%",
+      "severity": "Moderate",
+      "recommendation": "Schedule dermatologist review and monitor lesion changes for 14 days.",
+      "created_at": "2026-07-12T07:08:43.588Z"
+    },
+    {
+      "id": "skin_10b5b8853e90",
+      "patient_id": "pat_demo",
+      "image_url": "/uploads/skin-final.jpg",
+      "disease_name": "Skin Cancer Indicators",
+      "confidence_score": "85%",
+      "severity": "Low",
+      "recommendation": "Schedule dermatologist review and monitor lesion changes for 14 days.",
+      "created_at": "2026-07-12T07:09:57.158Z"
+    },
+    {
+      "id": "skin_3222d9f80481",
+      "patient_id": "pat_demo",
+      "image_url": "/uploads/images (1).jpg",
+      "disease_name": "Acne",
+      "confidence_score": "91%",
+      "severity": "Low",
+      "recommendation": "Schedule dermatologist review and monitor lesion changes for 14 days.",
+      "created_at": "2026-07-12T07:18:40.719Z"
+    }
+  ],
+  "mental_health_logs": [
+    {
+      "id": "mh_dc16374d370f",
+      "mood": "Low",
+      "message": "I feel overloaded and need help focusing",
+      "wellness_score": 60,
+      "risk": "monitor",
+      "created_at": "2026-07-12T07:07:23.976Z"
+    },
+    {
+      "id": "mh_464e10ecac76",
+      "mood": "Okay",
+      "message": "hello",
+      "wellness_score": 75,
+      "risk": "monitor",
+      "created_at": "2026-07-12T07:08:43.613Z"
+    },
+    {
+      "id": "mh_5d8cc8e58284",
+      "mood": "Okay",
+      "message": "I need a calmer schedule",
+      "wellness_score": 80,
+      "risk": "monitor",
+      "created_at": "2026-07-12T07:09:57.182Z"
+    },
+    {
+      "id": "mh_238886557d31",
+      "mood": "Good",
+      "message": "hello i have fever what i do",
+      "wellness_score": 84,
+      "risk": "monitor",
+      "created_at": "2026-07-12T07:19:35.492Z"
+    },
+    {
+      "id": "mh_ec7b1561b7ab",
+      "mood": "Good",
+      "message": "i am very dippresion what i do",
+      "wellness_score": 82,
+      "risk": "monitor",
+      "created_at": "2026-07-12T07:20:25.985Z"
+    },
+    {
+      "id": "mh_398cfce58628",
+      "mood": "Bad",
+      "message": "i have fever",
+      "wellness_score": 52,
+      "risk": "escalate",
+      "created_at": "2026-07-12T07:20:43.162Z"
+    }
+  ],
+  "mental_health_sessions": [],
+  "mood_logs": [],
+  "chat_history": [
+    {
+      "id": "chat_b2d9b961f68e",
+      "session_id": "mh_dc16374d370f",
+      "from": "patient",
+      "text": "I feel overloaded and need help focusing",
+      "created_at": "2026-07-12T07:07:23.976Z"
+    },
+    {
+      "id": "chat_fd91cb626a42",
+      "session_id": "mh_dc16374d370f",
+      "from": "ai",
+      "text": "Thanks for sharing. Since your mood is Low, try a 4-7-8 breathing cycle and a short screen-free walk today.",
+      "created_at": "2026-07-12T07:07:23.976Z"
+    },
+    {
+      "id": "chat_191c08aa47d2",
+      "session_id": "mh_464e10ecac76",
+      "from": "patient",
+      "text": "hello",
+      "created_at": "2026-07-12T07:08:43.613Z"
+    },
+    {
+      "id": "chat_bcb32c10b160",
+      "session_id": "mh_464e10ecac76",
+      "from": "ai",
+      "text": "Thanks for sharing. Since your mood is Okay, try a 4-7-8 breathing cycle and a short screen-free walk today.",
+      "created_at": "2026-07-12T07:08:43.613Z"
+    },
+    {
+      "id": "chat_7b8914edc1e3",
+      "session_id": "mh_5d8cc8e58284",
+      "from": "patient",
+      "text": "I need a calmer schedule",
+      "created_at": "2026-07-12T07:09:57.182Z"
+    },
+    {
+      "id": "chat_4f9f57f85618",
+      "session_id": "mh_5d8cc8e58284",
+      "from": "ai",
+      "text": "Thanks for sharing. Since your mood is Okay, try a 4-7-8 breathing cycle and a short screen-free walk today.",
+      "created_at": "2026-07-12T07:09:57.182Z"
+    },
+    {
+      "id": "chat_f6d43465643f",
+      "session_id": "mh_238886557d31",
+      "from": "patient",
+      "text": "hello i have fever what i do",
+      "created_at": "2026-07-12T07:19:35.492Z"
+    },
+    {
+      "id": "chat_ed20f1ca492d",
+      "session_id": "mh_238886557d31",
+      "from": "ai",
+      "text": "Thanks for sharing. Since your mood is Good, try a 4-7-8 breathing cycle and a short screen-free walk today.",
+      "created_at": "2026-07-12T07:19:35.492Z"
+    },
+    {
+      "id": "chat_648392c089b7",
+      "session_id": "mh_ec7b1561b7ab",
+      "from": "patient",
+      "text": "i am very dippresion what i do",
+      "created_at": "2026-07-12T07:20:25.985Z"
+    },
+    {
+      "id": "chat_67baead29c4f",
+      "session_id": "mh_ec7b1561b7ab",
+      "from": "ai",
+      "text": "Thanks for sharing. Since your mood is Good, try a 4-7-8 breathing cycle and a short screen-free walk today.",
+      "created_at": "2026-07-12T07:20:25.985Z"
+    },
+    {
+      "id": "chat_f3465430972f",
+      "session_id": "mh_398cfce58628",
+      "from": "patient",
+      "text": "i have fever",
+      "created_at": "2026-07-12T07:20:43.162Z"
+    },
+    {
+      "id": "chat_5d681ea53140",
+      "session_id": "mh_398cfce58628",
+      "from": "ai",
+      "text": "I hear that this feels heavy. I am escalating this to your care circle and suggesting immediate human support.",
+      "created_at": "2026-07-12T07:20:43.162Z"
+    }
+  ],
+  "risk_predictions": [
+    {
+      "id": "risk_83b222a74cb4",
+      "input": {
+        "alcohol": "low",
+        "heartRate": 82,
+        "bloodPressure": 136,
+        "smoking": "no",
+        "glucose": 124,
+        "bmi": 28,
+        "lifestyle": "moderate",
+        "age": 49
+      },
+      "predictions": [
+        {
+          "name": "Diabetes",
+          "risk": 63
+        },
+        {
+          "name": "Heart",
+          "risk": 60
+        },
+        {
+          "name": "Stroke",
+          "risk": 30
+        },
+        {
+          "name": "Hypertension",
+          "risk": 37
+        }
+      ],
+      "severity": "Moderate",
+      "recommendation": "Improve sleep, reduce sodium, keep weekly glucose logs, and book a preventive consult.",
+      "created_at": "2026-07-12T07:07:24.037Z"
+    },
+    {
+      "id": "risk_48a0617f3342",
+      "input": {
+        "heartRate": 82,
+        "bloodPressure": 136,
+        "bmi": 28,
+        "age": 49,
+        "glucose": 124
+      },
+      "predictions": [
+        {
+          "name": "Diabetes",
+          "risk": 63
+        },
+        {
+          "name": "Heart",
+          "risk": 60
+        },
+        {
+          "name": "Stroke",
+          "risk": 30
+        },
+        {
+          "name": "Hypertension",
+          "risk": 37
+        }
+      ],
+      "severity": "Moderate",
+      "recommendation": "Improve sleep, reduce sodium, keep weekly glucose logs, and book a preventive consult.",
+      "created_at": "2026-07-12T07:08:43.690Z"
+    },
+    {
+      "id": "risk_b3d5465e1d74",
+      "input": {
+        "heartRate": 84,
+        "bloodPressure": 138,
+        "bmi": 29,
+        "age": 50,
+        "glucose": 126
+      },
+      "predictions": [
+        {
+          "name": "Diabetes",
+          "risk": 66
+        },
+        {
+          "name": "Heart",
+          "risk": 63
+        },
+        {
+          "name": "Stroke",
+          "risk": 32
+        },
+        {
+          "name": "Hypertension",
+          "risk": 39
+        }
+      ],
+      "severity": "Moderate",
+      "recommendation": "Improve sleep, reduce sodium, keep weekly glucose logs, and book a preventive consult.",
+      "created_at": "2026-07-12T07:09:57.230Z"
+    },
+    {
+      "id": "risk_db9996cfa40c",
+      "input": {
+        "age": "42",
+        "bmi": "27",
+        "bloodPressure": "130",
+        "heartRate": "82",
+        "glucose": "110",
+        "lifestyle": "active",
+        "smoking": "no",
+        "alcohol": "low"
+      },
+      "predictions": [
+        {
+          "name": "Diabetes",
+          "risk": 51
+        },
+        {
+          "name": "Heart",
+          "risk": 55
+        },
+        {
+          "name": "Stroke",
+          "risk": 26
+        },
+        {
+          "name": "Hypertension",
+          "risk": 32
+        }
+      ],
+      "severity": "Moderate",
+      "recommendation": "Improve sleep, reduce sodium, keep weekly glucose logs, and book a preventive consult.",
+      "created_at": "2026-07-12T07:21:57.799Z"
+    },
+    {
+      "id": "risk_22c037f0db84",
+      "input": {
+        "age": "42",
+        "bmi": "27",
+        "bloodPressure": "000",
+        "heartRate": "82",
+        "glucose": "110",
+        "lifestyle": "active",
+        "smoking": "no",
+        "alcohol": "low"
+      },
+      "predictions": [
+        {
+          "name": "Diabetes",
+          "risk": 51
+        },
+        {
+          "name": "Heart",
+          "risk": 7
+        },
+        {
+          "name": "Stroke",
+          "risk": 5
+        },
+        {
+          "name": "Hypertension",
+          "risk": 10
+        }
+      ],
+      "severity": "Moderate",
+      "recommendation": "Improve sleep, reduce sodium, keep weekly glucose logs, and book a preventive consult.",
+      "created_at": "2026-07-12T07:22:09.404Z"
+    },
+    {
+      "id": "risk_5d8ce2bf54a6",
+      "input": {
+        "age": "96",
+        "bmi": "20",
+        "bloodPressure": "56",
+        "heartRate": "53",
+        "glucose": "26",
+        "lifestyle": "active",
+        "smoking": "yes",
+        "alcohol": "yes"
+      },
+      "predictions": [
+        {
+          "name": "Diabetes",
+          "risk": 8
+        },
+        {
+          "name": "Heart",
+          "risk": 7
+        },
+        {
+          "name": "Stroke",
+          "risk": 5
+        },
+        {
+          "name": "Hypertension",
+          "risk": 10
+        }
+      ],
+      "severity": "Low",
+      "recommendation": "Improve sleep, reduce sodium, keep weekly glucose logs, and book a preventive consult.",
+      "created_at": "2026-07-12T07:23:07.226Z"
+    }
+  ],
+  "disease_reports": [
+    {
+      "id": "dis_7a1e74fb01db",
+      "module": "General Symptoms Checker",
+      "prediction": "Lung Opacity",
+      "confidence": "80%",
+      "explanation": "Image and symptom features match known clinical pattern clusters in the demo model.",
+      "recommendation": "Share report with a licensed clinician for diagnosis confirmation.",
+      "image_url": "/uploads/codex-disease.jpg",
+      "created_at": "2026-07-12T05:22:15.464Z"
+    },
+    {
+      "id": "dis_6475353d8782",
+      "module": "Lung Disease Detection",
+      "prediction": "Low Risk",
+      "confidence": "85%",
+      "explanation": "Image and symptom features match known clinical pattern clusters in the demo model.",
+      "recommendation": "Share report with a licensed clinician for diagnosis confirmation.",
+      "image_url": "/uploads/lung-audit.png",
+      "created_at": "2026-07-12T07:07:24.078Z"
+    },
+    {
+      "id": "dis_9e4bd6b32205",
+      "module": "Lung Disease Detection",
+      "prediction": "Retinal Inflammation",
+      "confidence": "81%",
+      "explanation": "Image and symptom features match known clinical pattern clusters in the demo model.",
+      "recommendation": "Share report with a licensed clinician for diagnosis confirmation.",
+      "image_url": "/uploads/lung.png",
+      "created_at": "2026-07-12T07:08:43.722Z"
+    },
+    {
+      "id": "dis_6714dcc9912c",
+      "module": "General Symptoms Checker",
+      "prediction": "Pneumonia Pattern",
+      "confidence": "81%",
+      "explanation": "Image and symptom features match known clinical pattern clusters in the demo model.",
+      "recommendation": "Share report with a licensed clinician for diagnosis confirmation.",
+      "image_url": "/uploads/symptom-final.png",
+      "created_at": "2026-07-12T07:09:57.287Z"
+    },
+    {
+      "id": "dis_02d2fb2e73c5",
+      "module": "Eye Disease",
+      "prediction": "Lung Opacity",
+      "confidence": "89%",
+      "explanation": "Image and symptom features match known clinical pattern clusters in the demo model.",
+      "recommendation": "Share report with a licensed clinician for diagnosis confirmation.",
+      "image_url": "/uploads/22497-pterygium.jpg",
+      "created_at": "2026-07-12T07:24:54.553Z"
+    }
+  ],
+  "ocr_reports": [
+    {
+      "id": "ocr_de0f13899182",
+      "file_url": "/uploads/lab-report.pdf",
+      "doctor_name": "Dr. Asha Menon",
+      "hospital_name": "HOSX Apollo Digital Hospital",
+      "medicine_name": "Metformin",
+      "dosage": "500mg",
+      "frequency": "Twice daily after food",
+      "lab_results": "HbA1c 6.4%, LDL 112 mg/dL",
+      "created_at": "2026-07-12T07:03:25.723Z"
+    },
+    {
+      "id": "ocr_4aa11304f522",
+      "file_url": "/uploads/ocr-audit.pdf",
+      "doctor_name": "Dr. Asha Menon",
+      "hospital_name": "HOSX Apollo Digital Hospital",
+      "medicine_name": "Metformin",
+      "dosage": "500mg",
+      "frequency": "Twice daily after food",
+      "lab_results": "HbA1c 6.4%, LDL 112 mg/dL",
+      "created_at": "2026-07-12T07:07:24.135Z"
+    },
+    {
+      "id": "ocr_8241e64c5216",
+      "file_url": "/uploads/ocr.pdf",
+      "doctor_name": "Dr. Asha Menon",
+      "hospital_name": "HOSX Apollo Digital Hospital",
+      "medicine_name": "Metformin",
+      "dosage": "500mg",
+      "frequency": "Twice daily after food",
+      "lab_results": "HbA1c 6.4%, LDL 112 mg/dL",
+      "created_at": "2026-07-12T07:08:43.796Z"
+    },
+    {
+      "id": "ocr_414a63d92431",
+      "file_url": "/uploads/prescription-final.pdf",
+      "doctor_name": "Dr. Asha Menon",
+      "hospital_name": "HOSX Apollo Digital Hospital",
+      "medicine_name": "Metformin",
+      "dosage": "500mg",
+      "frequency": "Twice daily after food",
+      "lab_results": "HbA1c 6.4%, LDL 112 mg/dL",
+      "created_at": "2026-07-12T07:09:57.339Z"
+    },
+    {
+      "id": "ocr_a5b2096ee344",
+      "file_url": "/uploads/61L-qc5MVZL._AC_UF1000,1000_QL80_.jpg",
+      "doctor_name": "Dr. Asha Menon",
+      "hospital_name": "HOSX Apollo Digital Hospital",
+      "medicine_name": "Metformin",
+      "dosage": "500mg",
+      "frequency": "Twice daily after food",
+      "lab_results": "HbA1c 6.4%, LDL 112 mg/dL",
+      "created_at": "2026-07-12T07:27:33.975Z"
+    }
+  ],
+  "ocr_extracted_data": [
+    {
+      "id": "ocrx_06e5012951a7",
+      "report_id": "ocr_de0f13899182",
+      "data": {
+        "id": "ocr_de0f13899182",
+        "file_url": "/uploads/lab-report.pdf",
+        "doctor_name": "Dr. Asha Menon",
+        "hospital_name": "HOSX Apollo Digital Hospital",
+        "medicine_name": "Metformin",
+        "dosage": "500mg",
+        "frequency": "Twice daily after food",
+        "lab_results": "HbA1c 6.4%, LDL 112 mg/dL",
+        "created_at": "2026-07-12T07:03:25.723Z"
+      }
+    },
+    {
+      "id": "ocrx_33b40443b66d",
+      "report_id": "ocr_4aa11304f522",
+      "data": {
+        "id": "ocr_4aa11304f522",
+        "file_url": "/uploads/ocr-audit.pdf",
+        "doctor_name": "Dr. Asha Menon",
+        "hospital_name": "HOSX Apollo Digital Hospital",
+        "medicine_name": "Metformin",
+        "dosage": "500mg",
+        "frequency": "Twice daily after food",
+        "lab_results": "HbA1c 6.4%, LDL 112 mg/dL",
+        "created_at": "2026-07-12T07:07:24.135Z"
+      }
+    },
+    {
+      "id": "ocrx_1b607c393509",
+      "report_id": "ocr_8241e64c5216",
+      "data": {
+        "id": "ocr_8241e64c5216",
+        "file_url": "/uploads/ocr.pdf",
+        "doctor_name": "Dr. Asha Menon",
+        "hospital_name": "HOSX Apollo Digital Hospital",
+        "medicine_name": "Metformin",
+        "dosage": "500mg",
+        "frequency": "Twice daily after food",
+        "lab_results": "HbA1c 6.4%, LDL 112 mg/dL",
+        "created_at": "2026-07-12T07:08:43.796Z"
+      }
+    },
+    {
+      "id": "ocrx_57d87bbc9b54",
+      "report_id": "ocr_414a63d92431",
+      "data": {
+        "id": "ocr_414a63d92431",
+        "file_url": "/uploads/prescription-final.pdf",
+        "doctor_name": "Dr. Asha Menon",
+        "hospital_name": "HOSX Apollo Digital Hospital",
+        "medicine_name": "Metformin",
+        "dosage": "500mg",
+        "frequency": "Twice daily after food",
+        "lab_results": "HbA1c 6.4%, LDL 112 mg/dL",
+        "created_at": "2026-07-12T07:09:57.339Z"
+      }
+    },
+    {
+      "id": "ocrx_b8d46d9d36dd",
+      "report_id": "ocr_a5b2096ee344",
+      "data": {
+        "id": "ocr_a5b2096ee344",
+        "file_url": "/uploads/61L-qc5MVZL._AC_UF1000,1000_QL80_.jpg",
+        "doctor_name": "Dr. Asha Menon",
+        "hospital_name": "HOSX Apollo Digital Hospital",
+        "medicine_name": "Metformin",
+        "dosage": "500mg",
+        "frequency": "Twice daily after food",
+        "lab_results": "HbA1c 6.4%, LDL 112 mg/dL",
+        "created_at": "2026-07-12T07:27:33.975Z"
+      }
+    }
+  ],
+  "medications": [
+    {
+      "id": "med_cedef278d175",
+      "frequency": "Daily",
+      "dosage": "10mg",
+      "name": "AuditMed",
+      "time": "21:00",
+      "status": "scheduled",
+      "created_at": "2026-07-12T07:08:43.821Z"
+    },
+    {
+      "id": "med_c9a5d6b6d3ec",
+      "frequency": "Daily",
+      "dosage": "5mg",
+      "name": "AuditMed",
+      "time": "08:00",
+      "created_at": "2026-07-12T07:09:57.368Z"
+    }
+  ],
+  "medication_reminders": [],
+  "medication_logs": [],
+  "hospital_beds": [
+    {
+      "id": "bed_1",
+      "ward": "ICU",
+      "status": "available"
+    },
+    {
+      "id": "bed_2",
+      "ward": "Cardiology",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_3",
+      "ward": "Neurology",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_4",
+      "ward": "Emergency",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_5",
+      "ward": "ICU",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_6",
+      "ward": "Cardiology",
+      "status": "available"
+    },
+    {
+      "id": "bed_7",
+      "ward": "Neurology",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_8",
+      "ward": "Emergency",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_9",
+      "ward": "ICU",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_10",
+      "ward": "Cardiology",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_11",
+      "ward": "Neurology",
+      "status": "available"
+    },
+    {
+      "id": "bed_12",
+      "ward": "Emergency",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_13",
+      "ward": "ICU",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_14",
+      "ward": "Cardiology",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_15",
+      "ward": "Neurology",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_16",
+      "ward": "Emergency",
+      "status": "available"
+    },
+    {
+      "id": "bed_17",
+      "ward": "ICU",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_18",
+      "ward": "Cardiology",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_19",
+      "ward": "Neurology",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_20",
+      "ward": "Emergency",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_21",
+      "ward": "ICU",
+      "status": "available"
+    },
+    {
+      "id": "bed_22",
+      "ward": "Cardiology",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_23",
+      "ward": "Neurology",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_24",
+      "ward": "Emergency",
+      "status": "occupied"
+    }
+  ],
+  "hospitals": [],
+  "wards": [
+    {
+      "id": "ward_6c5e22b5bd40",
+      "name": "ICU",
+      "total": 30,
+      "occupied": 18
+    },
+    {
+      "id": "ward_a6b804d107d2",
+      "name": "Cardiology",
+      "total": 36,
+      "occupied": 22
+    },
+    {
+      "id": "ward_1f5da1cdd297",
+      "name": "Neurology",
+      "total": 42,
+      "occupied": 26
+    },
+    {
+      "id": "ward_221f4018338b",
+      "name": "Oncology",
+      "total": 48,
+      "occupied": 30
+    },
+    {
+      "id": "ward_f69f346290f1",
+      "name": "Pediatrics",
+      "total": 54,
+      "occupied": 34
+    },
+    {
+      "id": "ward_946ac00dc601",
+      "name": "Emergency",
+      "total": 60,
+      "occupied": 38
+    }
+  ],
+  "beds": [
+    {
+      "id": "bed_1",
+      "ward": "ICU",
+      "status": "available"
+    },
+    {
+      "id": "bed_2",
+      "ward": "Cardiology",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_3",
+      "ward": "Neurology",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_4",
+      "ward": "Emergency",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_5",
+      "ward": "ICU",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_6",
+      "ward": "Cardiology",
+      "status": "available"
+    },
+    {
+      "id": "bed_7",
+      "ward": "Neurology",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_8",
+      "ward": "Emergency",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_9",
+      "ward": "ICU",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_10",
+      "ward": "Cardiology",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_11",
+      "ward": "Neurology",
+      "status": "available"
+    },
+    {
+      "id": "bed_12",
+      "ward": "Emergency",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_13",
+      "ward": "ICU",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_14",
+      "ward": "Cardiology",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_15",
+      "ward": "Neurology",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_16",
+      "ward": "Emergency",
+      "status": "available"
+    },
+    {
+      "id": "bed_17",
+      "ward": "ICU",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_18",
+      "ward": "Cardiology",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_19",
+      "ward": "Neurology",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_20",
+      "ward": "Emergency",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_21",
+      "ward": "ICU",
+      "status": "available"
+    },
+    {
+      "id": "bed_22",
+      "ward": "Cardiology",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_23",
+      "ward": "Neurology",
+      "status": "occupied"
+    },
+    {
+      "id": "bed_24",
+      "ward": "Emergency",
+      "status": "occupied"
+    }
+  ],
+  "rooms": [],
+  "patients_admission": [],
+  "staff": [],
+  "hospital_alerts": [],
+  "notifications": [
+    {
+      "id": "not_adcc50b306a3",
+      "title": "Emergency SOS",
+      "message": "Family, hospital, SMS, email, and push notifications sent.",
+      "channel": "all",
+      "read": false,
+      "created_at": "2026-07-12T07:07:24.016Z"
+    },
+    {
+      "id": "not_08ec62dcffa9",
+      "title": "t",
+      "message": "m",
+      "channel": "push",
+      "read": true,
+      "created_at": "2026-07-12T07:08:06.480Z",
+      "read_at": "2026-07-12T07:08:06.507Z"
+    },
+    {
+      "id": "not_37b4a39dd733",
+      "title": "Emergency SOS",
+      "message": "Family, hospital, SMS, email, and push notifications sent.",
+      "channel": "all",
+      "read": false,
+      "created_at": "2026-07-12T07:08:43.663Z"
+    },
+    {
+      "id": "not_89bac75fef07",
+      "title": "Report generated",
+      "message": "health report is ready for download.",
+      "channel": "push",
+      "read": false,
+      "created_at": "2026-07-12T07:08:43.962Z"
+    },
+    {
+      "id": "not_ac96983a634d",
+      "title": "Emergency SOS",
+      "message": "Family, hospital, SMS, email, and push notifications sent.",
+      "channel": "all",
+      "read": false,
+      "created_at": "2026-07-12T07:09:57.205Z"
+    },
+    {
+      "id": "not_415325ed0c78",
+      "title": "Report generated",
+      "message": "health report is ready for download.",
+      "channel": "push",
+      "read": false,
+      "created_at": "2026-07-12T07:09:57.482Z"
+    },
+    {
+      "id": "not_a5fdc2fb8c01",
+      "title": "CRUD Notification",
+      "message": "round trip",
+      "channel": "email",
+      "read": true,
+      "created_at": "2026-07-12T07:11:21.855Z",
+      "read_at": "2026-07-12T07:11:21.877Z"
+    }
+  ],
+  "notification_logs": [],
+  "emergency_alerts": [
+    {
+      "id": "sos_157e4a3b6a3a",
+      "severity": "critical",
+      "status": "tracking",
+      "actions": [
+        "family",
+        "hospital",
+        "email",
+        "sms",
+        "push"
+      ],
+      "created_at": "2026-07-12T07:07:24.016Z"
+    },
+    {
+      "id": "sos_a5377043eb08",
+      "severity": "critical",
+      "status": "tracking",
+      "actions": [
+        "family",
+        "hospital",
+        "email",
+        "sms",
+        "push"
+      ],
+      "created_at": "2026-07-12T07:08:43.663Z"
+    },
+    {
+      "id": "sos_45160e0d0c7f",
+      "severity": "critical",
+      "status": "tracking",
+      "actions": [
+        "family",
+        "hospital",
+        "email",
+        "sms",
+        "push"
+      ],
+      "created_at": "2026-07-12T07:09:57.204Z"
+    },
+    {
+      "id": "esc_32aec2bf688b",
+      "type": "mental_health",
+      "severity": "high",
+      "status": "open",
+      "created_at": "2026-07-12T07:20:43.162Z"
+    }
+  ],
+  "emergency_contacts": [],
+  "emergency_history": [
+    {
+      "id": "sos_157e4a3b6a3a",
+      "severity": "critical",
+      "status": "tracking",
+      "actions": [
+        "family",
+        "hospital",
+        "email",
+        "sms",
+        "push"
+      ],
+      "created_at": "2026-07-12T07:07:24.016Z",
+      "event": "SOS_TRIGGERED"
+    },
+    {
+      "id": "sos_a5377043eb08",
+      "severity": "critical",
+      "status": "tracking",
+      "actions": [
+        "family",
+        "hospital",
+        "email",
+        "sms",
+        "push"
+      ],
+      "created_at": "2026-07-12T07:08:43.663Z",
+      "event": "SOS_TRIGGERED"
+    },
+    {
+      "id": "sos_45160e0d0c7f",
+      "severity": "critical",
+      "status": "tracking",
+      "actions": [
+        "family",
+        "hospital",
+        "email",
+        "sms",
+        "push"
+      ],
+      "created_at": "2026-07-12T07:09:57.204Z",
+      "event": "SOS_TRIGGERED"
+    }
+  ],
+  "fitness_logs": [
+    {
+      "id": "fit_a907503ea405",
+      "calories": 2140,
+      "sleep": 7.1,
+      "water": 2.4,
+      "steps": 8123,
+      "created_at": "2026-07-12T07:03:25.551Z"
+    },
+    {
+      "id": "fit_a6949451e1bb",
+      "calories": 2210,
+      "sleep": 7.4,
+      "water": 2.7,
+      "steps": 9450,
+      "created_at": "2026-07-12T07:07:24.099Z"
+    },
+    {
+      "id": "fit_5b0960f1340b",
+      "calories": 2210,
+      "sleep": 7.4,
+      "water": 2.7,
+      "steps": 9000,
+      "created_at": "2026-07-12T07:08:43.748Z"
+    },
+    {
+      "id": "fit_a7c02f5879c6",
+      "calories": 2190,
+      "sleep": 7,
+      "water": 2.5,
+      "steps": 8800,
+      "created_at": "2026-07-12T07:09:57.312Z"
+    },
+    {
+      "id": "fit_a91c1a9be31c",
+      "steps": "",
+      "water": "",
+      "sleep": "",
+      "calories": "",
+      "created_at": "2026-07-12T07:25:33.623Z"
+    }
+  ],
+  "nutrition_logs": [],
+  "ai_plans": [],
+  "voice_sessions": [],
+  "voice_logs": [
+    {
+      "id": "voice_c9d408f127b1",
+      "type": "stt",
+      "language": "English",
+      "transcript": "Schedule my medicine reminder for tonight",
+      "created_at": "2026-07-12T07:03:26.051Z"
+    },
+    {
+      "id": "voice_ac25d1212bbd",
+      "type": "stt",
+      "language": "English",
+      "transcript": "Book my cardiology visit tomorrow morning",
+      "created_at": "2026-07-12T07:07:24.216Z"
+    },
+    {
+      "id": "voice_0d40bea88c35",
+      "type": "tts",
+      "language": "Hindi",
+      "text": "Aapki davai ka samay ho gaya hai",
+      "created_at": "2026-07-12T07:07:24.235Z"
+    },
+    {
+      "id": "voice_6256768fba85",
+      "type": "stt",
+      "language": "English",
+      "transcript": "hello",
+      "created_at": "2026-07-12T07:08:43.847Z"
+    },
+    {
+      "id": "voice_4ea176f27b9d",
+      "type": "tts",
+      "language": "Hindi",
+      "text": "namaste",
+      "created_at": "2026-07-12T07:08:43.872Z"
+    },
+    {
+      "id": "voice_69f29668f0a6",
+      "type": "stt",
+      "language": "English",
+      "transcript": "Schedule my appointment",
+      "created_at": "2026-07-12T07:09:57.392Z"
+    },
+    {
+      "id": "voice_976316acc25d",
+      "type": "tts",
+      "language": "English",
+      "text": "hello",
+      "created_at": "2026-07-12T07:28:24.484Z"
+    }
+  ],
+  "family_members": [],
+  "family_permissions": [],
+  "family_notifications": [],
+  "analytics": [],
+  "health_scores": [],
+  "risk_scores": [],
+  "settings": {
+    "twoFactor": true,
+    "sessionTimeout": "30",
+    "updated_at": "2026-07-12T07:08:43.473Z"
+  },
+  "reports": [
+    {
+      "id": "rep_8d1bfb66b530",
+      "type": "health",
+      "format": "pdf",
+      "status": "generated",
+      "url": "/reports/health-1783840123962.pdf",
+      "created_at": "2026-07-12T07:08:43.962Z"
+    },
+    {
+      "id": "rep_a9e87bd15a9a",
+      "type": "health",
+      "format": "pdf",
+      "status": "generated",
+      "url": "/reports/health-1783840197482.pdf",
+      "created_at": "2026-07-12T07:09:57.482Z"
+    }
+  ]
+}

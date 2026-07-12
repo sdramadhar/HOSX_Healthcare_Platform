@@ -1,0 +1,289 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  PATIENT
+  DOCTOR
+  HOSPITAL_ADMIN
+  SUPER_ADMIN
+}
+
+enum Severity {
+  LOW
+  MODERATE
+  HIGH
+  CRITICAL
+}
+
+model User {
+  id           String   @id @default(cuid())
+  name         String
+  email        String   @unique
+  passwordHash String
+  role         Role     @default(PATIENT)
+  emailVerified Boolean @default(false)
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+  patient      Patient?
+  doctor       Doctor?
+  sessions     UserSession[]
+  auditLogs    AuditLog[]
+}
+
+model UserSession {
+  id           String   @id @default(cuid())
+  userId       String
+  refreshToken String
+  expiresAt    DateTime
+  createdAt    DateTime @default(now())
+  user         User     @relation(fields: [userId], references: [id])
+}
+
+model OtpVerification {
+  id        String   @id @default(cuid())
+  email     String
+  otpHash   String
+  purpose   String
+  expiresAt DateTime
+  verified  Boolean  @default(false)
+  createdAt DateTime @default(now())
+}
+
+model PasswordReset {
+  id        String   @id @default(cuid())
+  email     String
+  tokenHash String
+  expiresAt DateTime
+  used      Boolean  @default(false)
+  createdAt DateTime @default(now())
+}
+
+model Patient {
+  id             String   @id @default(cuid())
+  userId         String   @unique
+  age            Int?
+  gender         String?
+  bloodGroup     String?
+  height         Float?
+  weight         Float?
+  allergies      Json     @default("[]")
+  medicalHistory Json     @default("[]")
+  createdAt      DateTime @default(now())
+  user           User     @relation(fields: [userId], references: [id])
+  vitals         Vital[]
+  skinScans      SkinScan[]
+  appointments   Appointment[]
+}
+
+model Doctor {
+  id          String   @id @default(cuid())
+  userId      String   @unique
+  specialty   String
+  experience  Int
+  rating      Float    @default(5)
+  availability DoctorAvailability[]
+  user        User     @relation(fields: [userId], references: [id])
+}
+
+model Appointment {
+  id        String   @id @default(cuid())
+  patientId String?
+  doctorId  String?
+  status    String   @default("booked")
+  type      String   @default("video")
+  startsAt  DateTime?
+  meetingLink String?
+  notes     String?
+  createdAt DateTime @default(now())
+  patient   Patient? @relation(fields: [patientId], references: [id])
+}
+
+model DoctorAvailability {
+  id       String   @id @default(cuid())
+  doctorId String
+  startsAt DateTime
+  endsAt   DateTime
+  doctor   Doctor   @relation(fields: [doctorId], references: [id])
+}
+
+model IotDevice {
+  id        String   @id @default(cuid())
+  patientId String
+  name      String
+  type      String
+  status    String
+  createdAt DateTime @default(now())
+}
+
+model Vital {
+  id          String   @id @default(cuid())
+  patientId   String
+  heartRate   Int?
+  spo2        Int?
+  bloodPressure String?
+  temperature Float?
+  glucose     Float?
+  stressScore Int?
+  createdAt   DateTime @default(now())
+  patient     Patient  @relation(fields: [patientId], references: [id])
+}
+
+model HealthAlert {
+  id        String   @id @default(cuid())
+  patientId String?
+  type      String
+  severity  Severity
+  message   String
+  status    String   @default("open")
+  createdAt DateTime @default(now())
+}
+
+model SkinScan {
+  id              String   @id @default(cuid())
+  patientId       String
+  imageUrl        String
+  diseaseName     String
+  confidenceScore Float
+  severity        Severity
+  recommendation  String
+  createdAt       DateTime @default(now())
+  patient         Patient  @relation(fields: [patientId], references: [id])
+}
+
+model MentalHealthLog {
+  id              String   @id @default(cuid())
+  patientId       String?
+  mood            String
+  message         String?
+  anxietyScore    Int?
+  depressionScore Int?
+  wellnessScore   Int
+  risk            String
+  createdAt       DateTime @default(now())
+}
+
+model RiskPrediction {
+  id             String   @id @default(cuid())
+  patientId      String?
+  input          Json
+  predictions    Json
+  severity       Severity
+  recommendation String
+  createdAt      DateTime @default(now())
+}
+
+model DiseaseReport {
+  id             String   @id @default(cuid())
+  patientId      String?
+  module         String
+  prediction     String
+  confidence     Float
+  explanation    String
+  recommendation String
+  imageUrl       String?
+  createdAt      DateTime @default(now())
+}
+
+model OcrReport {
+  id           String   @id @default(cuid())
+  patientId    String?
+  fileUrl      String
+  doctorName   String?
+  hospitalName String?
+  medicineName String?
+  dosage       String?
+  frequency    String?
+  labResults   Json?
+  createdAt    DateTime @default(now())
+}
+
+model Medication {
+  id        String   @id @default(cuid())
+  patientId String?
+  name      String
+  dosage    String
+  frequency String
+  time      String?
+  active    Boolean  @default(true)
+  createdAt DateTime @default(now())
+}
+
+model Hospital {
+  id        String   @id @default(cuid())
+  name      String
+  address   String?
+  wards     Ward[]
+  createdAt DateTime @default(now())
+}
+
+model Ward {
+  id         String @id @default(cuid())
+  hospitalId String
+  name       String
+  beds       Bed[]
+  hospital   Hospital @relation(fields: [hospitalId], references: [id])
+}
+
+model Bed {
+  id      String @id @default(cuid())
+  wardId  String
+  number  String
+  status  String
+  ward    Ward   @relation(fields: [wardId], references: [id])
+}
+
+model Notification {
+  id        String   @id @default(cuid())
+  userId    String?
+  channel   String
+  title     String
+  message   String
+  read      Boolean  @default(false)
+  createdAt DateTime @default(now())
+}
+
+model EmergencyAlert {
+  id        String   @id @default(cuid())
+  patientId String?
+  lat       Float?
+  lng       Float?
+  severity  Severity
+  status    String   @default("tracking")
+  createdAt DateTime @default(now())
+}
+
+model FitnessLog {
+  id        String   @id @default(cuid())
+  patientId String?
+  steps     Int?
+  water     Float?
+  sleep     Float?
+  calories  Int?
+  createdAt DateTime @default(now())
+}
+
+model FamilyMember {
+  id        String   @id @default(cuid())
+  patientId String?
+  name      String
+  relation  String
+  email     String?
+  phone     String?
+  createdAt DateTime @default(now())
+}
+
+model AuditLog {
+  id        String   @id @default(cuid())
+  userId    String?
+  action    String
+  metadata  Json?
+  ip        String?
+  createdAt DateTime @default(now())
+  user      User?    @relation(fields: [userId], references: [id])
+}
